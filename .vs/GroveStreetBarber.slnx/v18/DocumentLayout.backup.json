@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jailson\\source\\repos\\GroveStreetBarber\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E52F0273-6284-283D-9E59-257B2AFAAE30}|GroveStreetBarber\\GroveStreetBarber.csproj|c:\\users\\jailson\\source\\repos\\grovestreetbarber\\grovestreetbarber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E52F0273-6284-283D-9E59-257B2AFAAE30}|GroveStreetBarber\\GroveStreetBarber.csproj|solutionrelative:grovestreetbarber\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jailson\\source\\repos\\GroveStreetBarber\\GroveStreetBarber\\Program.cs",
+              "RelativeDocumentMoniker": "GroveStreetBarber\\Program.cs",
+              "ToolTip": "C:\\Users\\Jailson\\source\\repos\\GroveStreetBarber\\GroveStreetBarber\\Program.cs",
+              "RelativeToolTip": "GroveStreetBarber\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T20:19:58.538Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

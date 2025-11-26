@@ -1,0 +1,14 @@
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\bin\Debug\net10.0\GroveStreetBarber.exe
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\bin\Debug\net10.0\GroveStreetBarber.deps.json
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\bin\Debug\net10.0\GroveStreetBarber.runtimeconfig.json
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\bin\Debug\net10.0\GroveStreetBarber.dll
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\bin\Debug\net10.0\GroveStreetBarber.pdb
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\obj\Debug\net10.0\GroveStreetBarber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\obj\Debug\net10.0\GroveStreetBarber.AssemblyInfoInputs.cache
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\obj\Debug\net10.0\GroveStreetBarber.AssemblyInfo.cs
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\obj\Debug\net10.0\GroveStreetBarber.csproj.CoreCompileInputs.cache
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\obj\Debug\net10.0\GroveStreetBarber.dll
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\obj\Debug\net10.0\refint\GroveStreetBarber.dll
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\obj\Debug\net10.0\GroveStreetBarber.pdb
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\obj\Debug\net10.0\GroveStreetBarber.genruntimeconfig.cache
+C:\Users\Jailson\source\repos\GroveStreetBarber\GroveStreetBarber\obj\Debug\net10.0\ref\GroveStreetBarber.dll
